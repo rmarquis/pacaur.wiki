@@ -1,0 +1,88 @@
+- 3.2.8 - fixed possible error with empty PKGBUILD and json files, fixed broken --fixbackend option (AUR 2.0.0 update).
+- 3.2.7 - fixed broken Out of Date check (AUR 2.0.0 update).
+- 3.2.6 - fixed broken --devel option (upstream change).
+- 3.2.5 - fixed error shown when maintainer broke repo intergrity (revert of feature added in 3.1.1), -dd command now uses the external, full bash solver.
+- 3.2.4 - clean option now correctly removes PKGBUIlDs in build directory, "--cc pkg" option now force removal of devel package when cleandevel option is enabled, hided misleading -f option in --help menu, minor code cleanup and man page update.
+- 3.2.3 - take clean/cleandevel options into account when cleaning building after stopping operation, fixed broken message output when entering 2 or more AUR packages, use yellow warning for skipping message, minor code and man page cleanup.
+- 3.2.2 - fixed builddir entirely cleaned when answering No to prompt or when ignoring some AUR package dependencies.
+- 3.2.1 - updated bash completion file to work with binary packages too (contributed by berz_, thx!)
+- 3.2.0 - readded builddir config option, removed --carch option, removed --ignore-ood search option, added --needed support for AUR pkgs, updated man page, code cleanup.
+- 3.1.2 - fixed double entry when using selective upgrade.
+- 3.1.1 - fixed possible duplicate entry when checking providers, fixed possible providercheck bug asking when upgrading, display error when maintainers break repo integrity.
+- 3.1.0 - added fast workflow support for multi-provider packages, make use of --edit option, editpkgbuild and editinstall variables in any operation, added cower --ignore-ood option support (cower-git only at the moment), fixed a parsing bug when using multiple --ignore options, some man page updates and code cleanup.
+- 3.0.3 - fixed -Sl not working when fallback mode is enabled, fixed -Sl and -Sg unecessarily asking sudo password, fixed color being shown with -Quqr operation, removed implicit ignore warning that is now handled by cower, removed double error message when using --download operation.
+- 3.0.2 - fixed selective editing regression, fixed broken --ignore switch when upgrading, added warning when explicitly ignoring an AUR package.
+- 3.0.1 - clean options --c/-cc now also bypass disabled clean/cleandevel config options when using -m, -y operations, fixed wrong error output when temporary PKGBUILD/json files are already downloaded, fixed double error output when using -sq, -i, kq operations, some code factorization.
+- 3.0.0 - large rewrite to make use of getopts argument parsing, added (hidden) --fixbackend option to quickly rebuild cower backend if necessary, removed buildDir variable from config file and use makepkg.conf BUILDDIR variable instead, defaulted editor var to vi in conf file, carchmagic option enabled by default, code factorization and cleanup.
+- 2.5.7 - fixed buildDir needing to be manually recreated after /tmp autocleanup at reboot when buildDir is set to tmpDir.
+- 2.5.6 - fixed password wrongly asked when tmpdir does not exist, check for tmpdir right permission only when needed, code cleanup.
+- 2.5.5 - fixed tmpdir right permission issue after using root user, fixed --ignore switch not working with binary packages when using -S, -Sw, -Sy operations.
+- 2.5.4 - fixed config file path in error messages, added error warning when using "pacaur -m" while clean option is enabled and $PKGDEST is undefined, fixed double prompt issue when answering "no" as root, removed some deprecated sudo code, minor man page typo fixes.
+- 2.5.3 - fixed more exit codes (override unconventional cower exit codes), improved bash completion (contributed by bertz_, thx!), man page and usage() cleanup. 
+- 2.5.2 - fixed "AUR targets (0)" issue when answering "no" to conflict checks, minor code and man page cleanup. 
+- 2.5.1 - fixed config file not read when XDG_CONFIG_DIRS has more than one directory defined, man page addition for editpkgbuild and editinstall options.
+- 2.5.0 - config file moved to /etc/xdg/pacaur/pacaur to support XDG standard properly, conflicts checks done before prompt again. No new features.
+- 2.4.8 - don't allow short -f option to be passed to pacman (deprecated in pacman 4.0.2), partial bash solver replaced with full bash solver to improve carchmagic support, binary dependencies listing optimization, some output message cleanup.
+- 2.4.7 - fixed potential cat error when carchmagic is used, fixed --force option not passed to pacman.
+- 2.4.6 - fixed error when aur packages are versioned while using carchmagic.
+- 2.4.5 - fixed "conflicts with everything bug" when carchmagic is used, and having ignored packages, and the AUR package has no AUR dependency.
+- 2.4.4 - improved bash-side solver when carchmagic is enabled (added dependency version support), binary dependencies listing code speedup, code refactoring and cleanup.
+- 2.4.3 - fixed not working -Su <pkg> with binary and aur packages. Selective update is still possible with "pacaur -u <pkg>". Some code refactoring.
+- 2.4.2 - show binary provider packages instead of binary dependencies, fixed binary dependencies sometimes listed more than once, always return 1 on error exit, more man page and code cleanup.
+- 2.4.1 - improved workflow when sudo isn't initialized: password is asked right after prompt instead of after first package build, fixed refresh with -S, -Sw used without argument, added additional "no target" sanity checks, improved ignored package management when updating, added packages counter to non-pacman like prompt, improved carch bash magic detection, code and man page cleanup.
+- 2.4.0 - pacaur now edit install script, added enable/disable editing of PKGBUILD and install script options, added option to retain devel package sources only, added hidden --carch flag to temporary enable carch compatibility, force English locale to avoid various issues with non English locales, entirely dropped su support (broken since 2.3.4) and made sudo a mandatory dependency, minor cleaning.
+- 2.3.11 - fixed broken -Sy when used without argument.
+- 2.3.10 - fixed pacman refresh (-Sy <pkg>,-Syw <pkg>) handling, changed prompt question when using -m/-Sw.
+- 2.3.9 - added sanity check when $EDITOR is not set, check conflicts after pkgbuild editing (not before), -m/-Sw option now install binary and aur dependencies to prevent compilation failure, some man page additions, code cleanup.
+- 2.3.8 - fixed broken -m, -y, -u commands when there are no ignored packages.
+- 2.3.7 - fixed new dependencies of an ignored package being installed when upgrading, fixed bug with --noconfirm used with ignored packages, ignored binary dependencies abort installation instead of letting makepkg failing.
+- 2.3.6 - fixed another conflict bug that might occur in upgrade or upgrade --devel operation only.
+- 2.3.5 - fixed package "conflicting with everything" bug, compatibility with white background terminal.
+- 2.3.4 - fixed conflict handling support, show warning when an upgrade has ignored binary deps, defaulted color option to false (as pacman-color is an optdep), some code optimization when using carch magic option.
+- 2.3.3 - fixed ignoredpkgs issue with upgrades that pull new dependencies, some interface cleaning, minor man page fix.
+- 2.3.2 - fixed issue with IgnorePkg var and aur dependencies handling.
+- 2.3.1 - sort and remove duplicate binary deps, fixed broken outofdate check (AUR 1.9 update), fixed cower --brief misuse in deps handling, some code optimization.
+- 2.3.0 - added carchmagic switch, always use https, added display of recursive binary deps, removed unecessary sudo -v call.
+- 2.2.10 - fixed binary aur deps not taken into account by the --ignore flag.
+- 2.2.9 - fixed bad versioning detection, default values in conf file are now consistent, code speedup when installing packages with no aur dependencies.
+- 2.2.8 - fixed broken --ignore switch.
+- 2.2.7 - fixed overwriting of internal variable.
+- 2.2.6 - fixed parsing of makedepends.
+- 2.2.5 - fixed -Sua operation, selective update now possible again, fixed typo in --help. 
+- 2.2.4 - "force" is now the default for -m and -y, some interface cleanup.
+- 2.2.3 - fixed 32/64bits bash magic issue (workaround for cower/FS#16352), added bash completion file (contributed by Mr.Shu, thx!).
+- 2.2.2 - pacaur now skip building of non-devel package that are already available in $PKGDEST (if defined), added --rebuild option to force rebuilding, minor visual enhancement with groups in -Qu output.
+- 2.2.1 - fixed cower config file error when not present, fixed tmpDir not created on startup bug, removed sourcing of abs.conf, fixed pacaur -u not working, fixed --asdeps/--asexplicit argument not taken into account when installing, updated usage() information.
+- 2.2.0 - simplified conf file, removed --abs option, removed --build option, -Qu option now show package groups, added -cc to clean entire build directory, added per user config file, code cleanup.
+- 2.1.11 - fixed non-pacman like operations failing bug introduced in 2.1.10, other minor corrections.
+- 2.1.10 - added ignored/reinstall/outofdate warnings, pass any unknown option to pacman (bugfix), interface and code cleanup.
+- 2.1.9 - added selective editing when using pacman-like commands, some code cleanup.
+- 2.1.8 - allow -Suw operation, prompt confirmation speed up, more code cleanup.
+- 2.1.7 - fixed bug when passing multi arguments that are available in the repo and in AUR. Code cleanup.
+- 2.1.6 - confirm first to allow faster workflow, use newly released expac dep instead of expac-git.
+- 2.1.5 - code cleaning, added AUR support for -Sc/-Scc option if $PKGDEST is defined.
+- 2.1.4 - fixed bug with ignorepkg and --devel option, makepkg use pacman-color if color is enabled.
+- 2.1.3 - fixed -Sur, -Syur, -Syyuur argument.
+- 2.1.2 - added missing --quiet option for --check, improved man page, more code cleanup.
+- 2.1.1 - fixed -Sii operation, fixed typo.
+- 2.1.0 - added --quiet, --ignore, --noedit, --noconfirm options. More code cleanup.
+- 2.0.0 - main() rewrite. Simpler, cleaner, faster code. Search return intersection of terms as pacman/cower do. Defined pacman-color as default pacman binary. Other little fixes here and there. Added a man page. No new features.
+- 1.2.3 - minor fixes, cleanup.
+- 1.2.2 - new simpler, more efficient and less buggy code for --build option.
+- 1.2.1 - minor cleanup() bugfix, removed buggy --build option.
+- 1.2.0 - sudo now optional (inspired by packer), cleanup git protected files bugfix.
+- 1.1.1 - devel packages upgrade bugfix.
+- 1.1.0 - added --devel flag to upgrade all dev package.
+- 1.0.1 - fixed --asdeps bug when using multi targets.
+- 1.0.0 - improved -Qu output is back. Use expac-git dependency instead (thanks to falconindy for the upstream change).
+- 0.9.10 - more typo fixes.
+- 0.9.9 - reverted to 0.9.7, typo fix.
+- 0.9.8 - improved -Qu output (show current and available version), added expac dependency.
+- 0.9.7 - added -r switch.
+- 0.9.6 - bug fixes.
+- 0.9.5 - implemented pacman fallback.
+- 0.9.4 - implemented --build command.
+- 0.9.3 - implemented --clean command, added missing -de option, code cleanup.
+- 0.9.2 - fixed configuration file path, sudo is now a dependency, fixed --edit command, improved --help command, visual enhancements.
+- 0.9.1 - fixed upgrade bug, pacman support fixes.
+- 0.9.0 - first public version.
