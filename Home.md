@@ -1,6 +1,5 @@
-Pacaur is a fast workflow AUR wrapper, using cower as backend. It aims on speed and simplicity, with an uncluttered interface.
+Pacaur is an Arch User Repository (AUR) helper aiming at speed and simplicity, designed to minimize user prompt interaction and to use an uncluttered interface. It is built upon the well designed cower and expac C backends.
 
 * Website: http://spyhawk.github.com/pacaur/
-* GitHub: https://github.com/Spyhawk/pacaur
 * ArchWiki: https://wiki.archlinux.org/index.php/Pacaur
 * Forum: https://bbs.archlinux.org/viewtopic.php?pid=937423
