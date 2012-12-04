@@ -1,8 +1,9 @@
+- 3.2.9 - improved bash completion file, minor man page update.
 - 3.2.8 - fixed possible error with empty PKGBUILD and json files, fixed broken --fixbackend option (AUR 2.0.0 update).
 - 3.2.7 - fixed broken Out of Date check (AUR 2.0.0 update).
 - 3.2.6 - fixed broken --devel option (upstream change).
 - 3.2.5 - fixed error shown when maintainer broke repo intergrity (revert of feature added in 3.1.1), -dd command now uses the external, full bash solver.
-- 3.2.4 - clean option now correctly removes PKGBUIlDs in build directory, "--cc pkg" option now force removal of devel package when cleandevel option is enabled, hided misleading -f option in --help menu, minor code cleanup and man page update.
+- 3.2.4 - clean option now correctly removes PKGBUIlDs in build directory, "--cc pkg" option now force removal of devel package when cleandevel option is enabled, hid misleading -f option in --help menu, minor code cleanup and man page update.
 - 3.2.3 - take clean/cleandevel options into account when cleaning building after stopping operation, fixed broken message output when entering 2 or more AUR packages, use yellow warning for skipping message, minor code and man page cleanup.
 - 3.2.2 - fixed builddir entirely cleaned when answering No to prompt or when ignoring some AUR package dependencies.
 - 3.2.1 - updated bash completion file to work with binary packages too (contributed by berz_, thx!)
