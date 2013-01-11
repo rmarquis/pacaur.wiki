@@ -1,3 +1,5 @@
+- 3.3.2 - really fixed pacman-color being set as default (reverted pacman binary substitution), added support for user ~/.makepkg.conf file.
+- 3.3.1 - fixed color var being ignored and using pacman-color as default.
 - 3.3.0 - improved security by removing all unnecessary bash sourcing, added notification before sourcing when using the full bash solver and when potential sudo malicious code is detected, added a new secure mode using cower internal solver (similar to the old carch magic option), use robuster RPC code, allow pacman binary substitution, code refactoring, some cleanup.
 - 3.2.9 - improved bash completion file, minor man page update.
 - 3.2.8 - fixed possible error with empty PKGBUILD and json files, fixed broken --fixbackend option (AUR 2.0.0 update).
