@@ -1,3 +1,4 @@
+- 3.4.2 - fixed a possible duplicate entry with -Sua pkg, much improved malicious sudo code.
 - 3.4.1 - show flagging date in outofdate check, hided --insecure from usage(), general functions cleanup.
 - 3.4.0 - added download and install size for binary dependencies at prompt, allow alternative pacman binary (use $PACMAN variable), moved main config file to /etc/xdg/pacaur/config, fixed password asked with -Sp, -Rp and -Up, fixed --noconfirm not working with PKGBUILD preview, fixed warning not shown with -d and binary packages, fixed install script not found when using variable substitution with brackets, fixed more potential locale issues, some optimization and code cleanup.
 - 3.3.2 - really fixed pacman-color being set as default (reverted pacman binary substitution), added support for user ~/.makepkg.conf file.
