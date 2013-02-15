@@ -1,4 +1,4 @@
-- 3.4.6 - fixed possible issue with cached packages reinstalled in loop.
+- 3.4.6 - fixed possible issue with cached packages reinstalled in loop when PKGDEST in not defined.
 - 3.4.5 - fixed binary package incorrectly considered as AUR package when ignored in pacman.conf, fixed possible out-of-date check issues when local json files in tmpfs are not uptodate anymore, improved security when sourcing, slightly improved download code, minor code cleanup.
 - 3.4.4 - fixed download size computed even if the package is already cached, fixed a possible grep error, improved error output for badly packaged taurballs.
 - 3.4.3 - fixed version mismatch with --devel (introduced in 3.4.1), use curl --compressed option to speed up --devel operation.
