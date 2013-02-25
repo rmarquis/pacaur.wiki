@@ -15,6 +15,7 @@ Quick install:
 * TBD
 
 # Pages
+* [Internationalization](https://github.com/Spyhawk/pacaur/blob/master/po/HOWTO)
 * [Known bugs](https://github.com/Spyhawk/pacaur/issues?labels=bug&state=open)
 * [[Changelog]]
 
