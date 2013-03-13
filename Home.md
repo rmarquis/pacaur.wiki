@@ -1,4 +1,4 @@
-Pacaur is an Arch User Repository (AUR) helper aiming at speed and simplicity, designed to minimize user prompt interaction and to use an uncluttered interface. It is built upon the well designed cower and expac C backends.
+Pacaur is an Arch User Repository (AUR) helper aiming at speed and simplicity, designed to **minimize user prompt interaction** and to use an uncluttered interface. It is built upon the well designed cower and expac C backends.
 
 # Installation
 Packages:
@@ -9,10 +9,6 @@ Dependencies:
 * cower
 * expac
 * sudo
-* pacman-color (optional)
-
-Quick install:
-* TBD
 
 # Pages
 * [Internationalization](https://github.com/Spyhawk/pacaur/blob/master/po/HOWTO)
