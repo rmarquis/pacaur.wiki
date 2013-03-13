@@ -11,6 +11,8 @@ Dependencies:
 * sudo
 
 # Pages
+* [Usage](https://wiki.archlinux.org/index.php/Pacaur)
+* [Troubleshooting](https://wiki.archlinux.org/index.php/Pacaur#Troubleshooting)
 * [Internationalization](https://github.com/Spyhawk/pacaur/blob/master/po/HOWTO)
 * [Known bugs](https://github.com/Spyhawk/pacaur/issues?labels=bug&state=open)
 * [[Changelog]]
