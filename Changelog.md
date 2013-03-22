@@ -1,3 +1,4 @@
+- 4.0.4 - fixed curl issue when using --continue-at - in .curlrc file, improved non url encoded package names code.
 - 4.0.3 - fixed an issue with package names not displayed correctly in prompt if they include special characters, added Spanish translation (contributed by gosella, thanks!).
 - 4.0.2 - fixed possible non AUR packages false positive warning when upgrading, fixed missing space in French translation.
 - 4.0.1 - fixed broken -k option, fixed possible reinstall check false positive when accepting to replace a conflicting package, fixed weird non breaking space character issue with French translation.
