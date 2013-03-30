@@ -1,3 +1,4 @@
+- 4.1.0 - use pacman internal color support instead of pacman-color, show repositories in prompt, added cached AUR packages check in prompt, added --asdeps/--needed support to makepkg, check devel package name extensions instead of parsing PKGBUILDs, added new version in --devel ignore warning.
 - 4.0.5 - fixed possible duplicate binary dependencies shown in prompt when one is provided by another binary dependency, fixed reinstall check false positive with strictly alphabetic versioning, fixed double ignore warning with -Sua, fixed possible duplicate package with --devel, man page update.
 - 4.0.4 - fixed curl issue when using --continue-at - in .curlrc file, improved package name url encoding code.
 - 4.0.3 - fixed an issue with package names not displayed correctly in prompt if they include special characters, added Spanish translation (contributed by gosella, thanks!).
