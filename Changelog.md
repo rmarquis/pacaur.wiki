@@ -1,3 +1,4 @@
+- 4.1.4 - fixed color output in sanity checks, fixed false positive sudo check when 'sudo' is in pkgdesc, fixed possible name cut issue, fixed automatic sudo timestamp refresh always active even when 'sudoloop' option is disabled, (re)fixed possible --devel double ignored warning, updated German and French translations, minor code cleanup.
 - 4.1.3 - fixed a collation issue when checking foreign packages (introduced in 4.1.2), updated Spanish translation (both fixes contributed by gosella, thanks!).
 - 4.1.2 - do not export LC_ALL (or LC_COLLATE if translation is available) globally to avoid possible unwanted side effects with vim config.
 - 4.1.1 - fixed half coloured output when #Colors is disabled in pacman.conf, do not enforce '--color always' by default, fixed additional cases when using the --color flag.
