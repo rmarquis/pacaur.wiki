@@ -1,3 +1,4 @@
+- 4.1.9 - fixed new version output of devel packages, fixed possible dependency ordering issue, bash solver optimization by avoiding to download twice the same taurball.
 - 4.1.8 - fixed a possible sanity infinite loop prior to the sudo security check.
 - 4.1.7 - fixed a providers check bug when the checked package has a versionned string, fixed the multiple conflict prompt for a single conflicting package, operation will now stop when a conflicting dependency is not replaced.
 - 4.1.6 - rebuild devel packages only if outofdate, use paccache instead of inhouse clean cache code, man page update. 
