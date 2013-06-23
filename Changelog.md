@@ -1,3 +1,4 @@
+- 4.1.11 - fixed providers check prompting for already provided providers when versioned, fixed install scripts names not always correctly detected, fixed default provider always listed as binary dependency when chosen provider is not the default choice, fixed "ghost" provided dependency shown in binary dependency list, fixed typo in Russian translation (by kyak).
 - 4.1.10 - fixed devel packages version in ignore output, fixed binary dependencies list in prompt when the chosen provider is not the default choice, added Russian translation (contributed by kyak, thanks!), minor man page changes.
 - 4.1.9 - fixed new version output of devel packages, fixed possible dependency ordering issue, bash solver optimization by avoiding to download twice the same taurball.
 - 4.1.8 - fixed a possible sanity infinite loop prior to the sudo security check.
