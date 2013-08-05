@@ -1,4 +1,4 @@
-- 4.1.14 - fixed binary conflict replacements not confirmed, binary package requirements are now checked when a package is replaced, fixed missing ConflictChecks() when using --noconfirm, fixed --root argument not passed to pacman/makepkg, renamed msg() internal function to avoid overwriting msg() makepkg subroutine.
+- 4.1.14 - fixed binary conflict replacements not confirmed, binary package requirements are now checked when a package is replaced, fixed missing ConflictChecks() when using --noconfirm, added sanity check when using the unsupported --root option, renamed msg() internal function to avoid overwriting msg() makepkg subroutine.
 - 4.1.13 - optimized .install script retrieval speed (by X-dark, thank!).
 - 4.1.12 - fixed additional sorting order with -Sua and foreign packages check.
 - 4.1.11 - fixed providers check prompting for already provided providers when versioned, fixed install scripts names not always correctly detected, fixed default provider always listed as binary dependency when chosen provider is not the default choice, fixed "ghost" provided dependency shown in binary dependency list, fixed typo in Russian translation (by kyak).
