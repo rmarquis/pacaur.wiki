@@ -1,3 +1,4 @@
+- 4.1.16 - fixed buggy requirement check for binary packages, fixed conflict checks mistakenly done on all  provided packages (installation of packages provided in both the repo and the AUR, such as Perl modules, is now possible again), completely rewritten ConflictChecks() code for AUR packages, updated Russian translation (by kyak, thanks!).
 - 4.1.15 - fixed binary requirement check with provided packages, fixed binary requirement error message displayed on multiline, some variable name adjustment for consistency.
 - 4.1.14 - fixed binary conflict replacements not confirmed, installed package requirements are now checked when a package is replaced, fixed missing ConflictChecks() when using --noconfirm, added sanity check when using the unsupported --root option, renamed msg() internal function to avoid overwriting msg() makepkg subroutine.
 - 4.1.13 - optimized .install script retrieval speed (by X-dark, thank!).
