@@ -1,3 +1,4 @@
+- 4.1.18 - fixed package build failure after vcs package build, added Polish translation (by Ludvick, thx!).
 - 4.1.17 - fixed --asdep status when installing cached packages, added Italian translation (by NoMore201, thx!).
 - 4.1.16 - fixed buggy requirement check for binary packages, fixed conflict checks mistakenly done on all  provided packages (installation of packages provided in both the repo and the AUR, such as Perl modules, is now possible again), completely rewritten ConflictChecks() code for AUR packages, updated Russian translation (by kyak, thanks!).
 - 4.1.15 - fixed binary requirement check with provided packages, fixed binary requirement error message displayed on multiline, some variable name adjustment for consistency.
