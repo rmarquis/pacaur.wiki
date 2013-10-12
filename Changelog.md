@@ -1,3 +1,4 @@
+- 4.1.19 - fixed vcs packages build as root user.
 - 4.1.18 - fixed package build failure after vcs package build, added Polish translation (by Ludvick, thx!).
 - 4.1.17 - fixed --asdep status when installing cached packages, added Italian translation (by NoMore201, thx!).
 - 4.1.16 - fixed buggy requirement check for binary packages, fixed conflict checks mistakenly done on all  provided packages (installation of packages provided in both the repo and the AUR, such as Perl modules, is now possible again), completely rewritten ConflictChecks() code for AUR packages, updated Russian translation (by kyak, thanks!).
