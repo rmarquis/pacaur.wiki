@@ -1,3 +1,4 @@
+- 4.1.20 - fixed empty variable processed in conflicts check. 
 - 4.1.19 - fixed vcs packages build as root user.
 - 4.1.18 - fixed package build failure after vcs package build, added Polish translation (by Ludvick, thx!).
 - 4.1.17 - fixed --asdep status when installing cached packages, added Italian translation (by NoMore201, thx!).
