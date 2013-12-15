@@ -1,3 +1,4 @@
+- 4.1.22 - fixed epoched vcs packages wrongly rebuild when up-to-date when using --devel.
 - 4.1.21 - the commands --ignore-odd and --no-ignore-odd are now passed directly to cower, added --votes option to sort search results by votes, minor man page enhancement.
 - 4.1.20 - fixed empty variable processed in conflicts check. 
 - 4.1.19 - fixed vcs packages build as root user.
