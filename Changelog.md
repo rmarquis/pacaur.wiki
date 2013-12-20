@@ -1,3 +1,4 @@
+- 4.1.23 - fixed non vcs packages not cleaned without cleandevel=true, PKGBUILDs of cached packages aren't edited anymore, added initial Zsh completion file by z33ky (many thanks!).
 - 4.1.22 - fixed epoched vcs packages wrongly rebuild when up-to-date when using --devel.
 - 4.1.21 - the commands --ignore-odd and --no-ignore-odd are now passed directly to cower, added --votes option to sort search results by votes, minor man page enhancement.
 - 4.1.20 - fixed empty variable processed in conflicts check. 
