@@ -1,3 +1,4 @@
+- 4.1.25 - fixed entire build directory cleaned when using ctrl-c quickly after the dependencies tree calculation has started.
 - 4.1.24 - fixed install permission of bash and zsh completion files, updated German translation (by pszalanski, thx!).
 - 4.1.23 - fixed non vcs packages not cleaned without cleandevel=true, PKGBUILDs of cached packages aren't edited anymore, added initial Zsh completion file by z33ky (many thanks!).
 - 4.1.22 - fixed epoched vcs packages wrongly rebuild when up-to-date when using --devel.
