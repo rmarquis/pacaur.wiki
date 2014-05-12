@@ -1,3 +1,4 @@
+- 4.1.27 - fixed ClassifyPkgs() regression with ignored packages.
 - 4.1.26 - show ignored packages in -Qu, added post install new orphan packages warning, fixed -Qu alignment when pkgs use more than one group, fixed error message with --download flag, fixed various compatibility issue with recent upstream change (expac-git), enhanced conflict check detection regex, -dd now displays all binary dependencies, enhanced zsh completion (by neeee, thx!), minor cleanup.
 - 4.1.25 - fixed entire build directory cleaned when using ctrl-c quickly after the dependencies tree calculation has started.
 - 4.1.24 - fixed install permission of bash and zsh completion files, updated German translation (by pszalanski, thx!).
