@@ -1,3 +1,4 @@
+- 4.1.29 - fixed packages classification issue when using foreign locale, updated French translation (by Neitsab, thx!).
 - 4.1.28 - fixed binary dependencies list when non default provider package is already installed.
 - 4.1.27 - fixed ClassifyPkgs() regression with ignored packages.
 - 4.1.26 - show ignored packages in -Qu, added post install new orphan packages warning, fixed -Qu alignment when pkgs use more than one group, fixed error message with --download flag, fixed various compatibility issue with recent upstream change (expac-git), enhanced conflict check detection regex, -dd now displays all binary dependencies, enhanced zsh completion (by neeee, thx!), minor cleanup.
