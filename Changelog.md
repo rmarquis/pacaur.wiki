@@ -1,3 +1,4 @@
+- 4.1.30 - fixed dependency status set to --asdep with -Sw when previously explicitly installed, check packages cache for not installed VCS packages, fixed sort order with comm, partial translations update.
 - 4.1.29 - fixed packages classification issue when using foreign locale, updated French translation (by Neitsab, thx!).
 - 4.1.28 - fixed binary dependencies list when non default provider package is already installed.
 - 4.1.27 - fixed ClassifyPkgs() regression with ignored packages.
