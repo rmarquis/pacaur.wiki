@@ -1,3 +1,4 @@
+- 4.2.5 - fixed PKGBUILD download issue when a split package has a different name than its first subpackage.
 - 4.2.4 - fixed dependencies order issue when upgrading when the IgnorePkg variable isn't empty (introduced in... 2.3.8), updated French translation (by Neitsab, thx!), minor man page update.
 - 4.2.3 - fixed build order issue when using '-Su package' or when using '-Su --devel' with non vcs packages upgrade (introduced in 4.2.2), fixed install reason set as explicit when using '-Su package', fixed target in 'Building packages' message.
 - 4.2.2 - fixed up-to-date VCS packages always rebuilt, fixed cached vcs packages always rebuilt, fixed build order issue with cached packages, fixed -de and -e operations with split packages.
