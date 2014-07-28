@@ -1,3 +1,4 @@
+- 4.2.8 - fixed solver dependency order regression, man page update.
 - 4.2.7 - fixed possible update issue when only a subpackage of a split package is installed, fixed issue when installing VCS packages when the corresponding VCS software isn't installed yet, updated German translation (by rumpelsepp, thx!), man page update.
 - 4.2.6 - removed sanity check when building without installing because of possible false positive, fixed package name mismatch when using --needed and VerbosePkgLists, man page update, updated Spanish translation (by Gosella, thx!).
 - 4.2.5 - fixed PKGBUILD download issue when a split package has a different name than its first subpackage.
