@@ -1,3 +1,4 @@
+- 4.2.11 - enhanced --rebuild/--needed flags consistency with --devel, added zsh AUR packages completion (by Neitsab, thx!), man page update.
 - 4.2.10 - fixed -Sw target unnecessarily checked for conflict, fixed -Sw when inputted packages is also a dependency, fixed wrongly colored output when using --quiet, added missing --needed flag to --help and man page, code cleanup, --help and man page update for consistency.
 - 4.2.9 - fixed cache check issue with VCS packages, code cleanup, man page update.
 - 4.2.8 - fixed solver dependency order regression, man page update.
