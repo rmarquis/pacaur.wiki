@@ -1,1 +1,1 @@
-[Website](http://spyhawk.github.com/pacaur/)
+[Arch Wiki page](https://wiki.archlinux.org/index.php/Pacaur)
