@@ -1,3 +1,4 @@
+- 4.2.14 - removed deprecated -ii from --help screen, added Turkish translation (by wakeup, thx!).
 - 4.2.13 - fixed --devel --needed not working as expected (broken in 4.2.11), fixed ConflictChecks() when package has no metadata, only supported VCS protocols can now be skipped if up-to-date (svn, git, hg and bzr), added nightly build packages support to --devel, updated Russian translation (by kyak, thx!).
 - 4.2.12 - conflicting packages are now readded after using -Sw operation, added Catalan translation (by alexhenrie, thx!).
 - 4.2.11 - enhanced --rebuild/--needed flags consistency with --devel, added zsh AUR packages completion (by lucy, thx!), man page update.
