@@ -1,3 +1,4 @@
+- 4.2.16 - all integrity checks are now done before the build process, added tracking of failed package builds, fixed build as root check, fixed error exit codes, added possible fix for binary repository errors.
 - 4.2.15 - removed hybrid solver, removed source fetch failure hack, fixed dependency errors displayed more than once, added --asort and --vsort command line options for alphabetical and votes sorting, prevent build as root, updated Polish translation (by Ludvick, thx!).
 - 4.2.14 - removed deprecated -ii from --help screen, added Turkish translation (by wakeup, thx!).
 - 4.2.13 - fixed --devel --needed not working as expected (broken in 4.2.11), fixed ConflictChecks() when package has no metadata, only supported VCS protocols can now be skipped if up-to-date (svn, git, hg and bzr), added nightly build packages support to --devel, updated Russian translation (by kyak, thx!).
