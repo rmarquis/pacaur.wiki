@@ -1,4 +1,4 @@
-- 4.2.18 - fixed --devel --needed, fixed final exit error, disabled Polish translation (breaks packages classification).
+- 4.2.18 - fixed --devel --needed always rebuilding, fixed final exit error, disabled Polish translation (breaks packages classification).
 - 4.2.17 - fixed broken dependencies check failure when checking integrity.
 - 4.2.16 - all integrity checks are now done before the build process, added tracking of failed package builds, fixed build as root check, fixed error exit codes, added possible fix for binary repository errors.
 - 4.2.15 - removed hybrid solver, removed source fetch failure hack, fixed dependency errors displayed more than once, added --asort and --vsort command line options for alphabetical and votes sorting, prevent build as root, updated Polish translation (by Ludvick, thx!).
