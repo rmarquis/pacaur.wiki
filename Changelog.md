@@ -1,3 +1,4 @@
+- 4.2.20 - error output now displays version of required dependencies, output of --silent option doesn't hide everything.
 - 4.2.19 - added --silent output option, fixed multi provider prompt when provider is in more than one repo, fixed cleanup done with -Sw/-m when PKGDEST is not defined, fixed makeopts not passed to integrity check, changed lock files extension to same extension as pacman, German translation update (by HerrNieschnell, thx!), fixed zsh completion for AUR packages (by modprobe, thx!), bash cleanup (by Adrian Goll, thx!), man page update.
 - 4.2.18 - fixed --devel --needed always rebuilding, fixed final exit error, disabled Polish translation (breaks packages classification).
 - 4.2.17 - fixed broken dependencies check failure when checking integrity.
