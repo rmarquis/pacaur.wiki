@@ -1,3 +1,4 @@
+- 4.2.24 - fixed multi digits providers input, fixed missing string not being translatable, added a workaround for non working Polish translation (by grimi, thx!), updated Polish translation (by Ludvick, thx!), code cleanup.
 - 4.2.23 - fixed missing vcs client set as makedep not installed, fixed translation support regression, updated Russian translation (by kyak, thx!).
 - 4.2.22 - reverted some of the shellsheck cleanup to fix a regression with extra flags passed to pacman.
 - 4.2.21 - fixed pkgver() of VCS packages not updated if present already in cache, fixed error when makedeps are required in prepare(), fixed VCS packages skipped with --needed when not installed, added support for repository usage level, fixed provided packages check for already provided packages, fixed spacing in -Qu output table for AUR packages version, shellcheck analysis cleanup.
