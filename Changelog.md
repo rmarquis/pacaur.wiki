@@ -1,3 +1,4 @@
+- 4.2.27 - fixed broken builddir cleanup with -cc (regression introduced in 4.2.22).
 - 4.2.26 - fixed user makepkg.conf file search path (by grawity, thx!), --devel flags can now be used with --check, new version of VCS packages changed to 'latest' when using --check, minor code cleanup, man page update. 
 - 4.2.25 - fixed makedeps displayed in prompt when package is already cached, fixed old version string not displayed when replacing packages (regression introduced in 4.2.20), minor man page update.
 - 4.2.24 - fixed multi digits providers input, fixed missing string not being translatable, added a workaround for non working Polish translation (by grimi, thx!), updated Polish translation (by Ludvick, thx!), code cleanup.
