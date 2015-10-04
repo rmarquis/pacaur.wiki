@@ -76,19 +76,3 @@ You can disable AUR completion using the following zstyle:
 
 The name `remote-access` mimics other completion zstyles like _cvs and _scp
 that use this for deciding whether to complete remote files or not.
-
-## Improving pacaur
-
-### Internationalization
-See [Internationalization howto](https://github.com/Spyhawk/pacaur/blob/master/po/HOWTO).
-
-### Bug reports
-When reporting problems, please:
-
-* check whether "makepkg -si" can build and install a package successfully. As pacaur relies exclusively on makepkg to build and install packages, the PKGBUILD must be corrected by its maintainer if makepkg fails.
-* check whether the package and its dependencies provide correct [[Arch_User_Repository#AUR_metadata|AUR metadata]].
-* check that the problem is reproducible, and is not caused by a misconfiguration of pacaur/pacman/makepkg/sudoers/gpg/etc.
-* post the ouput of "bash -x pacaur <your command>" in the [forum thread](https://bbs.archlinux.org/viewtopic.php?pid=937423) or on github to help debug the issue.
-
-## See also
-* [Forum page](https://bbs.archlinux.org/viewtopic.php?pid=937423)
