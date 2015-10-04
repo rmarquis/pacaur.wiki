@@ -1,7 +1,23 @@
 Pacaur is an Arch User Repository (AUR) helper aiming at speed and simplicity, designed to **minimize user prompt interaction** and to use an uncluttered interface. It is built upon the well designed cower and expac C backends.
 
+## Philosophy
+
+Pacaur's main feature revolves around a ''fast workflow'' idea, that is, '''spending as little time as possible interacting with package management prompts'''. Speed, simplicity and the need for an uncluttered interface were also taken into consideration.
+
+A few characteristics:
+
+* It minimizes user interaction, by retrieving and editing all PKGBUILDs, solving conflicts and asking about providers before building anything.
+* It fully supports split packages with proper independent subpackages installation.
+* It can be used as a separate AUR frontend, or a single tool to manage official and AUR packages.
+* It does not add a lot of features, but simply extends pacman to manage the AUR.
+* It solves the dependency tree entirely through the AUR RPC interface in a secure way.
+* It is a small bash script using existing tiny libraries and has very good performance with a small memory footprint.
+
+See also [https://bbs.archlinux.org/viewtopic.php?pid=937423#p937423 Why pacaur sucks less] in the official forum thread.
+
 ## Resources
-* [Installation, Documentation](https://wiki.archlinux.org/index.php/Pacaur)
+* [[Installation]]
+* [[Documentation]]
 * [[Changelog]]
 * [Known bugs](https://github.com/Spyhawk/pacaur/issues?labels=bug&state=open)
 * [Internationalization](https://github.com/Spyhawk/pacaur/blob/master/po/HOWTO)
