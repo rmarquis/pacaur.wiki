@@ -1,8 +1,9 @@
 # Documentation
 
+## General information
 See **man pacaur**.
 
-### Userbase target
+## Userbase target
 
 Pacaur has two types of users in mind:
 * those who prefer to have one single tool to manage AUR and official repositories,
@@ -104,7 +105,7 @@ editor="gvim --nofork"
 ## Improving pacaur
 
 ### Internationalization
-See [https://github.com/Spyhawk/pacaur/blob/master/po/HOWTO Internationalization howto].
+See [Internationalization howto](https://github.com/Spyhawk/pacaur/blob/master/po/HOWTO).
 
 ### Bug reports
 When reporting problems, please:
@@ -112,11 +113,10 @@ When reporting problems, please:
 * check whether "makepkg -si" can build and install a package successfully. As pacaur relies exclusively on makepkg to build and install packages, the PKGBUILD must be corrected by its maintainer if makepkg fails.
 * check whether the package and its dependencies provide correct [[Arch_User_Repository#AUR_metadata|AUR metadata]].
 * check that the problem is reproducible, and is not caused by a misconfiguration of pacaur/pacman/makepkg/sudoers/gpg/etc.
-* post the ouput of "bash -x pacaur <your command>" in the [https://bbs.archlinux.org/viewtopic.php?pid=937423 forum thread] or on [https://github.com/Spyhawk/pacaur github] to help debug the issue.
+* post the ouput of "bash -x pacaur <your command>" in the [forum thread](https://bbs.archlinux.org/viewtopic.php?pid=937423) or on github to help debug the issue.
 
 ### Feature requests
 Pacaur is considered as being "feature complete" and will most probably not include any new features. However, any improvement request or patch will be considered, and might be implemented as long as the objectives of speed, simplicity, fast workflow, uncluttered interface and the Arch way are respected.
 
 ## See also
-* [https://bbs.archlinux.org/viewtopic.php?pid=937423 Forum page]
-* [https://github.com/rmarquis/pacaur pacaur's github page]
+* [Forum page](https://bbs.archlinux.org/viewtopic.php?pid=937423)
