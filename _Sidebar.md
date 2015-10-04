@@ -1,1 +1,1 @@
-[Arch Wiki page](https://wiki.archlinux.org/index.php/Pacaur)
+[Forum thread](https://bbs.archlinux.org/viewtopic.php?pid=937423)
