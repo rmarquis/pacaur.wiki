@@ -1,1 +1,1 @@
-Pacaur documentation
+[Pacaur documentation](Home)
