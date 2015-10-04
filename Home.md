@@ -13,7 +13,7 @@ A few characteristics:
 * It solves the dependency tree entirely through the AUR RPC interface in a secure way.
 * It is a small bash script using existing tiny libraries and has very good performance with a small memory footprint.
 
-See also [https://bbs.archlinux.org/viewtopic.php?pid=937423#p937423 Why pacaur sucks less] in the official forum thread.
+See also [Why pacaur sucks less](https://bbs.archlinux.org/viewtopic.php?pid=937423#p937423) in the official forum thread.
 
 ## Resources
 * [[Installation]]
