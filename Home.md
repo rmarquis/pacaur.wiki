@@ -7,9 +7,13 @@ Pacaur is an Arch User Repository (AUR) helper aiming at speed and simplicity, d
 * [[Installation]]
 * [[Documentation]]
 * [[Troubleshooting]]
-* [[Requests]]
 
 ## Development
+* [[Bug reports]]
+* [[Requests]]
 * [[Changelog]]
 * [Known bugs](https://github.com/Spyhawk/pacaur/issues?labels=bug&state=open)
 * [Internationalization](https://github.com/Spyhawk/pacaur/blob/master/po/HOWTO)
+
+## See also
+* [Forum thread](https://bbs.archlinux.org/viewtopic.php?pid=937423)
