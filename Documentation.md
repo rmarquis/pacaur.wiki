@@ -1,5 +1,3 @@
-# Documentation
-
 ## General information
 See **man pacaur**.
 
