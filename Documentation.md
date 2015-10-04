@@ -90,8 +90,5 @@ When reporting problems, please:
 * check that the problem is reproducible, and is not caused by a misconfiguration of pacaur/pacman/makepkg/sudoers/gpg/etc.
 * post the ouput of "bash -x pacaur <your command>" in the [forum thread](https://bbs.archlinux.org/viewtopic.php?pid=937423) or on github to help debug the issue.
 
-### Feature requests
-Pacaur is considered as being "feature complete" and will most probably not include any new features. However, any improvement request or patch will be considered, and might be implemented as long as the objectives of speed, simplicity, fast workflow, uncluttered interface and the Arch way are respected.
-
 ## See also
 * [Forum page](https://bbs.archlinux.org/viewtopic.php?pid=937423)
