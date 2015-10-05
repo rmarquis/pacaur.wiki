@@ -6,8 +6,6 @@ Pacaur is an AUR helper aiming at speed and simplicity, designed to **minimize u
 * [[Philosophy]]
 * [[Troubleshooting]]
 
-* [[Documentation]]
-
 ## Development
 * [[Requests]]
 * [Internationalization](https://github.com/Spyhawk/pacaur/blob/master/po/HOWTO)
