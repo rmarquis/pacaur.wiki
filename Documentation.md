@@ -39,21 +39,3 @@ Defaults passwd_timeout=0
 </pre>
 
 Alternatively, enable the '''sudoloop''' option in the config file.
-
-### Auto completion
-
-#### Bash
-Because of speed issue, AUR completion is disabled by default.
-
-You can enable it by uncommenting this line in the {{ic|/usr/share/bash-completion/completions/pacaur}} file:
-
-    # S) _pacman_pkg Slq; _cower_pkg;; # disabled. Too slow and no fallback var support.
-
-#### Zsh
-
-You can disable AUR completion using the following zstyle:
-
-    zstyle ':completion:*:pacaur:*' remote-access false
-
-The name `remote-access` mimics other completion zstyles like _cvs and _scp
-that use this for deciding whether to complete remote files or not.
