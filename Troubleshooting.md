@@ -19,7 +19,13 @@ When using gvim as editor, gvim opens but the build continues. In the config fil
 editor="gvim --nofork"
 </pre>
 
+### Password prompt timeout
 
+To avoid password prompt timeout (typiclaly when you go grab a coffee when waiting for the build to finish), disable it in your sudoers:
+
+ Defaults passwd_timeout=0
+
+Alternatively, enable the _sudoloop_ option.
 ### Auto completion
 
 #### Bash
