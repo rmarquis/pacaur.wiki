@@ -1,17 +1,7 @@
 ## General information
 See **man pacaur**.
 
-## Userbase target
-
-Pacaur has two types of users in mind:
-* those who prefer to have one single tool to manage AUR and official repositories,
-* those who prefer to keep their AUR frontend separate from Pacman.
-
-As such there are two sets of commands: 
-* commands that wrap the pacman binary (-S, -Ss, -Si, -Sw. -Su, -Qu, -Sc) and extend its functions to the AUR. This behavior can be disabled with the ''fallback'' variable in the config file.
-* commands that are AUR specific (-s, -i, -m, -y, -k, -u).
-
-### Example
+## Fallback
 By default, pacaur -Ss ''package'' will search the repo, then the AUR if necessary.
 
  $ pacaur -Ss expac
@@ -39,15 +29,6 @@ pacaur -s ''package'' will search the AUR only.
      pacman database extraction utility
 
 ## Configuration
-
-### Config files
-Pacaur fully honors pacman and makepkg configuration files, as well as the sudoers and cower config file (if existing).
-
-In particular, the following options in {{ic|/etc/pacman.conf}} can be used for further configuration:
-* '''Colors''' to enable colored output.
-* '''VerbosePkgLists''' to display the name, version and size of target packages formatted as a table.
-
-Note that pacman and makepkg '''environment variables''' ({{ic|$BUILDDIR}}, {{ic|$PKGDEST}}, {{ic|$PACMAN}}, ...) are fully honored.
 
 ### Sudo configuration
 Pacaur is designed to be used with [[sudo]] for minimal password prompting and your {{ic|/etc/sudoers}} should be configured accordingly.
