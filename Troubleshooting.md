@@ -18,3 +18,22 @@ When using gvim as editor, gvim opens but the build continues. In the config fil
 <pre>
 editor="gvim --nofork"
 </pre>
+
+
+### Auto completion
+
+#### Bash
+Because of speed issue, AUR completion is disabled by default.
+
+You can enable it by uncommenting this line in the _/usr/share/bash-completion/completions/pacaur_ file:
+
+    # S) _pacman_pkg Slq; _cower_pkg;; # disabled. Too slow and no fallback var support.
+
+#### Zsh
+
+You can disable AUR completion using the following zstyle:
+
+    zstyle ':completion:*:pacaur:*' remote-access false
+
+The name `remote-access` mimics other completion zstyles like _cvs and _scp
+that use this for deciding whether to complete remote files or not.
