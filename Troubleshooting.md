@@ -2,28 +2,26 @@
 
 ### Dependency pod2man not found
 
-If the required ''pod2man'' dependency isn't found when building with makepkg, you'll have to ensure {{ic|/usr/bin/core_perl}} is in your system {{ic|$PATH}}.
+If the required ''pod2man'' dependency isn't found when building with makepkg, you'll have to ensure _/usr/bin/core_perl_ is in your system _$PATH_.
 
 ### No results found for error
-If pacman or its dependencies are updated, pacaur may output "no results found for error". If this occurs, you may need to [[Arch_User_Repository#Acquire_build_files|rebuild]] the {{AUR|cower}} backend.
+If pacman or its dependencies are updated, pacaur may output "no results found for error". If this occurs, you may need to rebuild the cower backend.
 
 ### Host name error
 When checking AUR packages for updates, pacaur outputs a lot of "no results found for [packages]:" messages in spite of the internet line working correctly.
-* [[General recommendations#DNS_speed_improvement|Configure your DNS server]] to improve queries speed. Try using Google primary DNS (8.8.8.8 and 8.8.4.4).
+* [Configure your DNS server](https://wiki.archlinux.org/index.php/General_recommendations#DNS_speed_improvement) to improve queries speed. Try using Google primary DNS (8.8.8.8 and 8.8.4.4).
 * Alternatively, tweak cower's config file to decrease the number of threads used in "MaxThread" variable.
 
 ### Using gvim as editor
 When using gvim as editor, gvim opens but the build continues. In the config file, try:
 
-<pre>
-editor="gvim --nofork"
-</pre>
+    editor="gvim --nofork"
 
 ### Password prompt timeout
 
-To avoid password prompt timeout (typiclaly when you go grab a coffee when waiting for the build to finish), disable it in your sudoers:
+To avoid password prompt timeout (typically when you go grab a coffee while waiting for the build to finish), disable it in your sudoers:
 
- Defaults passwd_timeout=0
+    Defaults passwd_timeout=0
 
 Alternatively, enable the _sudoloop_ option.
 ### Auto completion
