@@ -1,11 +1,10 @@
+See **NOTES** section in **man page**.
+
 > Most complicated errors result from out-dated pacaur/cower package in your system, in case you did not even understand what the error is about and/or cannot find any solution, try explicitly updating your pacaur/cower first.
 
 ### Dependency pod2man not found
 
 If the required ''pod2man'' dependency isn't found when building with makepkg, you'll have to ensure _/usr/bin/core_perl_ is in your system _$PATH_.
-
-### No results found for error
-If pacman or its dependencies are updated, pacaur may output "no results found for error". If this occurs, you may need to rebuild the cower backend.
 
 ### Host name error
 When checking AUR packages for updates, pacaur outputs a lot of "no results found for [packages]:" messages in spite of the internet line working correctly.
@@ -17,13 +16,6 @@ When using gvim as editor, gvim opens but the build continues. In the config fil
 
     editor="gvim --nofork"
 
-### Password prompt timeout
-
-To avoid password prompt timeout (typically when you go grab a coffee while waiting for the build to finish), disable it in your sudoers:
-
-    Defaults passwd_timeout=0
-
-Alternatively, enable the _sudoloop_ option.
 ### Auto completion
 
 #### Bash
