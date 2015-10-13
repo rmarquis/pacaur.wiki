@@ -1,6 +1,6 @@
-See **NOTES** section in **man page**.
+For general troubleshooting, see **NOTES** section in **man page**.
 
-> Most complicated errors result from out-dated pacaur/cower package in your system, in case you did not even understand what the error is about and/or cannot find any solution, try explicitly updating your pacaur/cower first.
+> If encountering any issues, ensure first that your are using the latest versions of cower and pacaur.
 
 ### Dependency pod2man not found
 
