@@ -14,4 +14,5 @@ Pacaur is an AUR helper aiming at speed and simplicity, designed to **minimize u
 * [[Changelog]]
 
 ## See also
+* [Man page](https://github.com/rmarquis/pacaur/blob/master/README.pod)
 * [Forum thread](https://bbs.archlinux.org/viewtopic.php?pid=937423)
