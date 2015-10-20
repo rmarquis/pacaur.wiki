@@ -8,7 +8,7 @@ If the required ''pod2man'' dependency isn't found when building with makepkg, y
 
 ### Host name error
 When checking AUR packages for updates, pacaur outputs a lot of "no results found for [packages]:" messages in spite of the internet line working correctly.
-* [Configure your DNS server](https://wiki.archlinux.org/index.php/General_recommendations#DNS_speed_improvement) to improve queries speed. Try using Google primary DNS (8.8.8.8 and 8.8.4.4).
+* [Configure your DNS server](https://wiki.archlinux.org/index.php/General_recommendations#DNS_performance) to improve queries speed. Try using Google primary DNS (8.8.8.8 and 8.8.4.4).
 * Alternatively, tweak cower's config file to decrease the number of threads used in "MaxThread" variable.
 
 ### Using gvim as editor
