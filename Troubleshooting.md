@@ -6,11 +6,6 @@ For general troubleshooting, see **NOTES** section in **man page**.
 
 If the required ''pod2man'' dependency isn't found when building with makepkg, you'll have to ensure _/usr/bin/core_perl_ is in your system _$PATH_.
 
-### Host name error
-When checking AUR packages for updates, pacaur outputs a lot of "no results found for [packages]:" messages in spite of the internet line working correctly.
-* [Configure your DNS server](https://wiki.archlinux.org/index.php/General_recommendations#DNS_performance) to improve queries speed. Try using Google primary DNS (8.8.8.8 and 8.8.4.4).
-* Alternatively, tweak cower's config file to decrease the number of threads used in "MaxThread" variable.
-
 ### Using gvim as editor
 When using gvim as editor, gvim opens but the build continues. In the config file, try:
 
