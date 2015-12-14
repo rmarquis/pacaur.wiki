@@ -1,3 +1,4 @@
+- 4.4.2 - fixed build files diff viewing, updated man page, updated Russian translation (by kyak, thx!).
 - 4.4.1 - fixed git pull issue with VCS packages that have locally updated pkgver.
 - 4.4.0 - replaced use of --pkg with pacman -U for split packages (as --pkg will be removed in pacman/makepkg 5.0), added git clone support, added build files diff viewing, removed --clean operation (now done by default), removed clean and cleandevel config option (now superseeded by SRCDEST variable), extended -Sc/-Scc to take SRCDEST into account, renamed editpkgbuild config variable to displaybuildfiles, readded --root long option support, code cleanup, man page update.
 - 4.3.2 - fixed CheckDepends not taken into account, updated Catalan translation (by alexhenrie, thx!).
