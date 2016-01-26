@@ -2,6 +2,8 @@ Pacaur is an AUR helper aiming at speed and simplicity, designed to **minimize u
 
 > Pacaur is targeted at **advanced users** who want some degree of automation for repetitive tasks. It is designed upon your assumed knowledge of the [manual build process](https://wiki.archlinux.org/index.php/Arch_User_Repository) with makepkg and its configuration options, the AUR as well as pacman, cower, sudo, and gpg configuration options. If you want to make full use of pacaur, you have to master these tools first and be ready to deal with the expected unexpected breakage.
 
+See also [Why pacaur sucks less](https://bbs.archlinux.org/viewtopic.php?pid=937423#p937423) in the official forum thread.
+
 ## Documentation
 * [[Philosophy]]
 * [[Troubleshooting]]
