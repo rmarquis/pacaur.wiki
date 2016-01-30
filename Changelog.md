@@ -1,3 +1,4 @@
+- 4.4.5 - fixed false warning conflict issue due to group field possibly returned when checking for providers, fixed split packages unnecessarily installed with -Sw.
 - 4.4.4 - fixed VCS package installation with -Su --devel, added --assume-installed.
 - 4.4.3 - fixed dependency solver when a dependency has explicit version requirement with epoch.
 - 4.4.2 - fixed build files diff viewing, updated man page, updated Russian translation (by kyak, thx!).
