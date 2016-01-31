@@ -1,3 +1,4 @@
+- 4.4.6 - fixed conflict check code not working when installing base package replacing its vcs counterpart (regression introduced in 4.4.5), added warning when the package can't be installed due to a mismatching metadata in .SRCINFO and PKGBUILD files. 
 - 4.4.5 - fixed false warning conflict issue due to group field possibly returned when checking for providers, fixed split packages unnecessarily installed with -Sw.
 - 4.4.4 - fixed VCS package installation with -Su --devel, added --assume-installed.
 - 4.4.3 - fixed dependency solver when a dependency has explicit version requirement with epoch.
