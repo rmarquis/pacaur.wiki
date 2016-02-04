@@ -1,3 +1,4 @@
+- 4.5.1 - fixed installation failure when the PKGBUILD redefines PKGEXT locally to prevent compression, updated Russian and Japanese translations (by kyak and MakeNowJust, thx!)
 - 4.5.0 - added versioning check in binary conflictcheck (requires expac 5), added new pacman 5.0 options support, minor code cleanup.
 - 4.4.6 - fixed conflict check code not working when installing base package replacing its vcs counterpart (regression introduced in 4.4.5), added warning when the package can't be installed due to a mismatching metadata in .SRCINFO and PKGBUILD files. 
 - 4.4.5 - fixed false warning conflict issue due to group field possibly returned when checking for providers, fixed split packages unnecessarily installed with -Sw.
