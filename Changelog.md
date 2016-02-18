@@ -1,3 +1,4 @@
+- 4.5.3 - fixed ignored flag index in -Qua, fixed cached repo packages size displayed when PKGEXT is not set to default value, fixed packages installation not skipped when the build fails, fixed installation of repo conflicting packages not correctly installed by makpekg, code cleanup, updated Japanese translation (by MakeNowJust, thx!).
 - 4.5.2 - fixed password asked when /usr/bin/pacman is explicitly set in sudoers, fixed installation failure when a trailing blank space exists in PKGBUILDs pkgver/pkgrel/epoch variables when updating local version of VCS packages, updated Japanese translation (by MakeNowJust, thx!).
 - 4.5.1 - fixed installation failure when the PKGBUILD redefines PKGEXT locally to prevent compression (regression introduced in 4.4.0), updated Russian and Japanese translations (by kyak and MakeNowJust, thx!).
 - 4.5.0 - added versioning check in binary conflictcheck (requires expac 5), added new pacman 5.0 options support, minor code cleanup.
