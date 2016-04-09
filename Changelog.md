@@ -6,14 +6,14 @@
 * enabled sudoloop config option by default
 * reworked search options with --sort and --rsort flags and removed --asort, --psort and --vsort
 * added --by search flag (RPCv5)
-* avoid to use cower directly for upgrade and update checks (help when libalpm gets a soname bump)
+* avoid to use cower directly for upgrade and update checks to avoid total breakage when the libalpm gets a soname bump
 * removed --ignorerepo support
 * updated --help for better dual commands sets explanation
 * added proper licensing and changed it from GPL to ISC
 * code cleanup
 * man page update
 * added Slovak translation (by pakapusta, thx!)
-* updated Japanese, Russian, Spanish and Dutch translations (by kyak, MakeNowJust, Yoshi2889 and ChuckDaniels87, thx!)
+* updated Russian, Japanese, Dutch and Spanish translations (by kyak, MakeNowJust, Yoshi2889 and ChuckDaniels87, thx!)
 
 ### 4.5.6
 * fixed broken binary cached packages detection (broken in 4.5.4)
