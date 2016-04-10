@@ -1,3 +1,8 @@
+### 4.6.1
+* fixed multi packages installation when $PKGDEST is not set (regression introduced in 4.6.0)
+* fixed sudo permissions with all -D options
+* fixed -Sc behavior to act like pacman (regression introduced in 4.1.5!)
+* updated Slovak translation (by DoctorJellyface, thx!)
 
 ### 4.6.0
 * changed default clone directory location from /tmp/pacaur-$USER to $XDG_CACHE_HOME/pacaur
