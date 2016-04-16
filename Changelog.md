@@ -1,3 +1,10 @@
+### 4.6.2
+* fixed uninstalled packages not removed with -Sc (regression introduced in 4.6.1)
+* exclude .SRCINFO files from diff viewing
+* minor cleanup and man page update
+* added Serbian (sr and sr@latin) translation (by Faenriis, thx!)
+* updated German translation (by Tblue, thx!)
+
 ### 4.6.1
 * fixed multi packages installation when $PKGDEST is not set (regression introduced in 4.6.0)
 * fixed sudo permissions with all -D options
