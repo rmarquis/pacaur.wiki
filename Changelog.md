@@ -1,3 +1,7 @@
+### 4.6.3
+* fixed new dependencies not found with --devel (regression introduced in 4.6.0)
+* updated Slovak translation (by DoctorJellyface, thx!)
+
 ### 4.6.2
 * fixed uninstalled packages not removed with -Sc (regression introduced in 4.6.1)
 * exclude .SRCINFO files from diff viewing
