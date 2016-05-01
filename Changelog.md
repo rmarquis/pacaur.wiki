@@ -1,3 +1,8 @@
+### 4.6.4
+* enhanced multiarch support on i686 with gcc-multilib package wrongly installed
+* readded support for cower IgnorePkg directive (was removed in 4.6.0)
+* updated Polish translation (by Ludvick, thx!)
+
 ### 4.6.3
 * fixed new dependencies not found with --devel (regression introduced in 4.6.0)
 * updated Slovak translation (by DoctorJellyface, thx!)
