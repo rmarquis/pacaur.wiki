@@ -1,6 +1,7 @@
 **Note:** Pacaur is targeted at **advanced** users who want some degree of automation for repetitive tasks. As such, the user is expected to be familiar with the AUR manual build process with makepkg and its configuration options, as well as being knowledgeable about sudo and gpg configuration.
 
 This means that **absolutely no support** is provided, unless you are ready to pay for it.
+
 ----
 
 When reporting problems, please ensure that:
