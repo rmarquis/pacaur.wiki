@@ -1,3 +1,16 @@
+### 4.6.5
+* adjusted prompt style to better match pacman 5 output
+* use shallow git clones for initial AUR clone
+* fixed sudo permission with -Fsy
+* fixed installation of nightly packages with updated pkgver
+* fixed ignored check version mismatch
+* fixed search compatibility with double dash arguments
+* fixed error message with -R and -U with empty target
+* fixed missing translation marker
+* updated Slovak translation (by DoctorJellyface, thx!)
+* minor code optimization and code cleanup
+* man page update
+
 ### 4.6.4
 * enhanced multiarch support on i686 with gcc-multilib package wrongly installed
 * readded support for cower IgnorePkg directive (was removed in 4.6.0)
