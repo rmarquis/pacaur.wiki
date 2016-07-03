@@ -1,3 +1,9 @@
+### 4.6.6
+* fixed -Qo -Fo arguments with space not forwarded
+* fixed an issue with .SRCINFO displayed in build files diff (by blueyed, thx!)
+* added commit messages in build files diff view (by blueyed, thx!)
+* added Danish translation (by filipkemuel, thx!)
+
 ### 4.6.5
 * adjusted prompt style to better match pacman 5 output
 * use shallow git clones for initial AUR clone
