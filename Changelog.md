@@ -1,3 +1,8 @@
+### 4.6.7
+* fixed top level makedeps and checkdeps not taken into account when PKGDEST is unset
+* fixed inconsistent -Sc -Scc input prompts
+* fixed duplicate cache cleaning when set in CacheDir
+
 ### 4.6.6
 * fixed -Qo -Fo arguments with space not forwarded
 * fixed an issue with .SRCINFO displayed in build files diff (by blueyed, thx!)
