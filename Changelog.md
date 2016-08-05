@@ -1,5 +1,5 @@
 ### 4.6.7
-* fixed top level makedeps and checkdeps not taken into account when PKGDEST is unset
+* fixed top level makedeps and checkdeps not taken into account when PKGDEST is unset (regression introduced in 4.2.25)
 * fixed inconsistent -Sc -Scc input prompts
 * fixed duplicate cache cleaning when set in CacheDir
 
