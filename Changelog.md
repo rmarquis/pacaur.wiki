@@ -1,3 +1,7 @@
+### 4.6.8
+* fixed options parser for -Qo -Fo arguments with space (half fixed in 4.6.6)
+* fixed makedeps not installed when cached
+
 ### 4.6.7
 * fixed inconsistent -Sc -Scc input prompts
 * fixed duplicate cache cleaning when set in CacheDir
