@@ -9,11 +9,11 @@ See also [Why pacaur sucks less](https://bbs.archlinux.org/viewtopic.php?pid=937
 * [[Troubleshooting]]
 
 ## Development
-* [[Requests]]
-* [Internationalization](https://github.com/Spyhawk/pacaur/blob/master/po/HOWTO)
 * [[Bug reports]]
 * [Known bugs](https://github.com/Spyhawk/pacaur/issues?labels=bug&state=open)
+* [[Requests]]
 * [[Changelog]]
+* [Internationalization](https://github.com/Spyhawk/pacaur/blob/master/po/HOWTO)
 
 ## See also
 * [Man page](https://github.com/rmarquis/pacaur/blob/master/README.pod)
