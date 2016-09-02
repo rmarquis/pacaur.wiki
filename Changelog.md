@@ -1,3 +1,8 @@
+### 4.6.9
+* fixed target check when ignoring packages
+* fixed dependency status not set when using others pacman options
+* updated French and Portuguese translations (by Nevax07 and rccavalcanti, thx!)
+
 ### 4.6.8
 * fixed options parser for -Qo -Fo arguments with space (half fixed in 4.6.6)
 * fixed top level makedeps and checkdeps not installed when cached (half fixed in 4.6.7)
