@@ -11,6 +11,8 @@ See also [Why pacaur sucks less](https://bbs.archlinux.org/viewtopic.php?pid=937
 ## Development
 * [[Bug reports]]
 * [Known bugs](https://github.com/Spyhawk/pacaur/issues?labels=bug&state=open)
+* [Upstream issues](https://github.com/Spyhawk/pacaur/issues?labels=upstream&state=open)
+* [Community involvment](https://github.com/Spyhawk/pacaur/issues?labels=community&state=open)
 * [[Requests]]
 * [[Changelog]]
 * [Internationalization](https://github.com/Spyhawk/pacaur/blob/master/po/HOWTO)
