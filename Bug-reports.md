@@ -6,6 +6,7 @@ This means that **absolutely no support** is provided, unless you are ready to p
 
 When reporting problems, please ensure that:
 
+* you have checked the [existing reported issues](https://github.com/rmarquis/pacaur/issues) to not post duplicate.
 * you have read the *Notes* section of the man page.
 * you are using the latest versions of pacaur and its dependencies. Old versions are not supported.
 * **makepkg -s** can build a package successfully. As pacaur relies exclusively on makepkg to build packages, the PKGBUILD must be corrected by its maintainer if makepkg fails.
