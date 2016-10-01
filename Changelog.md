@@ -1,3 +1,6 @@
+### 4.6.10
+* fixed installation when packages have hard version requirement
+
 ### 4.6.9
 * fixed target check when ignoring packages
 * fixed dependency status not set when using others pacman options
