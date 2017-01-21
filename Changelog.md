@@ -1,3 +1,45 @@
+### 4.7.0 - WIP
+* added AURDEST directory cleaning in -Sca
+* added untracked clone files cleaning in -Sca
+* added topological sorting for faster dependency solver
+* added AUR versionning check for targets
+* added AUR versionning check support to --ignorecheck
+* added AUR package completion with -S by default
+* added -Qua --devel version check with --needed
+* added error code check when editing
+* added more info in -Si
+* added internationalization support in -Si
+* added conflicts check between targets
+* added classification of packages support in -d option
+* added $VISUAL priority over $EDITOR
+* added checks for dumb terminal (by kcolford, thx!)
+* added AUR orphan check
+* added outofdate timestamp in -Si (requires latest cower)
+* replaced -Qur and -Qua by -Qun and -Qum for consistency
+* replaced paccache usage by CacheDir of pacman.conf
+* replaced /tmp for files usage by /run/user/<UID> and /run/lock
+* fixed warning for packages not found in repo not pluralized
+* fixed unnecessary curl calls made to the AUR
+* fixed -Qu alignment with longer AUR package names
+* fixed error exit code for -Ss, -Qu, -Sc, -Su, -d
+* fixed system locale not used as date format in out-of-date check
+* fixed automatic split request when URI is too large 
+* fixed providers check when provided by target
+* fixed -Sc, -Scc with --noconfirm
+* fixed some Zsh completion issues (by ChuckDaniels87, thx!)
+* fixed incomplete bash completion
+* fixed argument parsing with equal separated value
+* fixed color removed with --quiet in all operations
+* fixed broken editor executable check
+* fixed -Qu with uninstalled package
+* fixed config loading from second XDG_CONFIG_DIRS path (by chenxiaolong, thx!)
+* fixed target install when target conflicts with itself
+* fixed prepare() not taken into account when adjusting pkgver
+* fixed ignored VCS dependency stops update with --devel
+* updated Portuguese translation (by rccavalcanti, thx!)
+* updated Dutch translation (by 14mRh4X0r, thx!)
+* man page update
+
 ### 4.6.10
 * fixed installation when packages have hard version requirement
 
