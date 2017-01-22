@@ -15,6 +15,7 @@
 * added checks for dumb terminal (by kcolford, thx!)
 * added AUR orphan check
 * added outofdate timestamp in -Si (requires latest cower)
+* added new optional package check
 * replaced -Qur and -Qua by -Qun and -Qum for consistency
 * replaced paccache usage by CacheDir of pacman.conf
 * replaced /tmp for files usage by /run/user/<UID> and /run/lock
