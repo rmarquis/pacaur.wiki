@@ -41,7 +41,6 @@
 * fixed ignored VCS dependency stops update with --devel
 * fixed removal of sudo lock when using Ctrl+C
 * fixed new lines spacing with CleanCache()
-
 * updated Portuguese translation (by rccavalcanti, thx!)
 * updated Dutch translation (by 14mRh4X0r, thx!)
 * man page update
