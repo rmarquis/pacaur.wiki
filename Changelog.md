@@ -16,6 +16,8 @@
 * added AUR orphan check
 * added outofdate timestamp in -Si (requires latest cower)
 * added new optional package check
+* added dependency tree error tracker
+* added required package error tracker with conflicts
 * replaced -Qur and -Qua by -Qun and -Qum for consistency
 * replaced paccache usage by CacheDir of pacman.conf
 * replaced /tmp for files usage by /run/user/<UID> and /run/lock
@@ -37,6 +39,9 @@
 * fixed target install when target conflicts with itself
 * fixed prepare() not taken into account when adjusting pkgver
 * fixed ignored VCS dependency stops update with --devel
+* fixed removal of sudo lock when using Ctrl+C
+* fixed new lines spacing with CleanCache()
+
 * updated Portuguese translation (by rccavalcanti, thx!)
 * updated Dutch translation (by 14mRh4X0r, thx!)
 * man page update
