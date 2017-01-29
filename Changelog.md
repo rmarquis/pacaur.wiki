@@ -43,6 +43,7 @@
 * fixed new lines spacing with CleanCache()
 * updated Portuguese translation (by rccavalcanti, thx!)
 * updated Dutch translation (by 14mRh4X0r, thx!)
+* updated Spanish translation (by ChuckDaniels87, thx!)
 * man page update
 
 ### 4.6.10
