@@ -45,7 +45,8 @@
 * updated Portuguese translation (by rccavalcanti, thx!)
 * updated Dutch translation (by 14mRh4X0r, thx!)
 * updated Spanish translation (by ChuckDaniels87, thx!)
-* added (partial) Finnish translation (by Mikaela and durazell. thx!)
+* added (partial) Finnish translation (by Mikaela and durazell, thx!)
+* added compatibility for Norwegian language (by eigan, thx!) 
 * man page update
 
 ### 4.6.10
