@@ -18,6 +18,7 @@
 * added new optional package check
 * added dependency tree error tracker
 * added required package error tracker with conflicts
+* added dependency cycle error tracker
 * replaced -Qur and -Qua by -Qun and -Qum for consistency
 * replaced paccache usage by CacheDir of pacman.conf
 * replaced /tmp for files usage by /run/user/<UID> and /run/lock
@@ -44,6 +45,7 @@
 * updated Portuguese translation (by rccavalcanti, thx!)
 * updated Dutch translation (by 14mRh4X0r, thx!)
 * updated Spanish translation (by ChuckDaniels87, thx!)
+* added (partial) Finnish translation (by Mikaela and durazell. thx!)
 * man page update
 
 ### 4.6.10
