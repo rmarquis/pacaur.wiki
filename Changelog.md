@@ -1,3 +1,6 @@
+### 4.7.1
+* fixed editor detection when variable uses space
+
 ### 4.7.0
 * added AURDEST directory cleaning in -Sca
 * added untracked clone files cleaning in -Sca
