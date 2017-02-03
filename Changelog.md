@@ -1,4 +1,4 @@
-### 4.7.0 - WIP
+### 4.7.0
 * added AURDEST directory cleaning in -Sca
 * added untracked clone files cleaning in -Sca
 * added topological sorting for faster dependency solver
