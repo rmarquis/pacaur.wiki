@@ -1,3 +1,9 @@
+### 4.7.2
+* fixed editor detection with multi arguments variable
+* fixed AUR sorted names produce wrong updates
+* moved lock file from /run/lock/ to /run/user/$UID
+* added Slovene translation (by zskamljic, thx!)
+
 ### 4.7.1
 * fixed editor detection when variable uses space
 
