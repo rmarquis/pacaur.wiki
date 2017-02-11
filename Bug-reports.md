@@ -2,12 +2,11 @@
 
 If you are not a makepkg wizard already, help yourself with the wiki and stay away from this helper!
 
-This means that **absolutely no support** is provided, unless you are ready to pay for it.
+This means that **absolutely no support** is provided, unless you are ready to pay for it. For paying support, see Paypal link in man page.
 
 ----
 
 AND FOR GODS SAKE, don't ask questions to me. I'm not here to fix your freaking INCOMPETENCE.
-Or.give.me.MONEY. For paying support, see Paypal link in man page.
 
 (Yes, the behavior of people that shouldn't use pacaur in the first place forces me to phrase it this way).
 
