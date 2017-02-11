@@ -1,3 +1,11 @@
+### 4.7.3
+* fixed prepare() run multiple times
+* fixed --edit with -d/--download command
+* fixed exit status with .SRCINFO mismatch error
+* fixed size of cached binary packages interpreted as malformed octal number
+* use XDG_RUNTIME_DIR as default tmp directory
+* updated Spanish translation (by jristz, thx!) 
+
 ### 4.7.2
 * fixed editor detection with multi arguments variable
 * fixed AUR sorted names produce wrong updates
