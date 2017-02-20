@@ -1,3 +1,8 @@
+### 4.7.4
+* fixed error message with -Dh, -Rh, -Uh
+* added Simplified Chinese translation (by kizayoi, thx!)
+* updated Spanish translation (by ChuckDaniels87, thx!) 
+
 ### 4.7.3
 * fixed prepare() run multiple times
 * fixed --edit with -d/--download command
