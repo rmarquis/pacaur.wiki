@@ -1,3 +1,6 @@
+### 4.7.5
+* fixed -Dk wrongly asks for target
+
 ### 4.7.4
 * fixed error message with -Dh, -Rh, -Uh
 * added Simplified Chinese translation (by kizayoi, thx!)
