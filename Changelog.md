@@ -1,7 +1,7 @@
 ### 4.7.6
 * fixed bad array subscript message if no foreign package is installed (by tptb, thx!)
 * fixed error with -Qu --devel --needed
-* fixed fixed list shift with split packages and -Qum --devel --needed
+* fixed package list shifted with split packages and -Qum --devel --needed
 * fixed environment variables not preserved
 * fixed dependency error solver with multiple targets
 * update Spanish translation (by jristz, thx!)
