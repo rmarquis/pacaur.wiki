@@ -1,3 +1,9 @@
+### 4.7.7
+* use git diff with as diffcmd with displaybuildfiles=diff
+* fixed possible duplicate with -Qumq --devel
+* fixed possible i18n prompt input mismatch when pacaur doesn't have a translation yet (by juergenhoetzel, thx!)
+* fixed missing space in Portuguese translation (by guixxx, thx!)
+
 ### 4.7.6
 * fixed bad array subscript message if no foreign package is installed (by tptb, thx!)
 * fixed error with -Qu --devel --needed
