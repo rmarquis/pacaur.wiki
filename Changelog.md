@@ -1,3 +1,6 @@
+### 4.7.8
+* fixed AUR upgrade with many AUR packages installed, due to nginx default URL length limit being reached sooner with curl using HTTP/2 with HTTPS.
+
 ### 4.7.7
 * use git diff with as diffcmd with displaybuildfiles=diff
 * fixed possible duplicate with -Qumq --devel
