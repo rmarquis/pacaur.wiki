@@ -1,3 +1,12 @@
+### 4.7.9
+* added missing IgnoreGroup support
+* added missing Groups display in --info (requires latest cower)
+* fixed -Syuq breaks package installation
+* fixed local version in prompt when provided by multiple local packages
+* man page update
+* updated Spanish translation (by jristz, thx!)
+* updated Italian translation (by ItachiSan, thx!)
+
 ### 4.7.8
 * fixed AUR upgrade with many AUR packages installed, due to nginx default URL length limit being reached sooner with curl using HTTP/2 with HTTPS.
 
