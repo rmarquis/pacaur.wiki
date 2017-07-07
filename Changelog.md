@@ -1,3 +1,12 @@
+### 4.7.10
+* fixed hang when versioned AUR target is not found
+* fixed -k not limited to AUR packages only (regression introduced in 4.7.0)
+* fixed version of errored dependencies not displayed in error message
+* expanded error message when package fails to install
+* always clean existing build before extraction to avoid build failure (meson)
+* also preserve PACMAN env variable
+* sanity check on PACMAN env variable to ensure it is not set to 'pacaur' (circular call)
+
 ### 4.7.9
 * added missing IgnoreGroup support
 * added missing Groups display in --info (requires latest cower)
