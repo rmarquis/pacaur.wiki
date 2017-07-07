@@ -3,9 +3,9 @@
 * fixed -k not limited to AUR packages only (regression introduced in 4.7.0)
 * fixed version of errored dependencies not displayed in error message
 * expanded error message when package fails to install
-* always clean existing build before extraction to avoid build failure (meson)
+* always clean existing build before extraction to avoid build failure (f.e. with meson)
 * also preserve PACMAN env variable
-* sanity check on PACMAN env variable to ensure it is not set to 'pacaur' (circular call)
+* sanity check on PACMAN env variable to ensure it is not set to 'pacaur' to infinite circular call
 
 ### 4.7.9
 * added missing IgnoreGroup support
