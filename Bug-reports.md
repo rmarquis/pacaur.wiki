@@ -1,3 +1,7 @@
+This project is now [unmaintained].
+
+----
+
 **Note:** Pacaur is targeted at **advanced** users who want some degree of automation for repetitive tasks. As such, the user is expected to be familiar with the AUR manual build process with makepkg and its configuration options, as well as being knowledgeable about sudo and gpg configuration.
 
 If you are not a makepkg wizard already, help yourself with the wiki and stay away from this helper!
