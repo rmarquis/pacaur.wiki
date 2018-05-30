@@ -1,3 +1,34 @@
+### 4.7.90
+* set nano as default editor
+* added new AUR specific commands set
+* added clean and cleanall operations
+* deprecated -d --download operation
+* moved installed status next to version in --info
+* added explicit check for pacman database lock
+* added --literal search option support
+* added --devel support for -daily extension
+* added check for git error
+* added versioning check for providers
+* adjusted symlink removal compatibility (pacman 5.1)
+* adjusted parsing for deprecated --root
+* optimized speed of repo dependencies computation
+* optimized speed when using [testing] repo
+* fixed default provider always selected as choice
+* fixed prompt display when provided by a single provider
+* fixed path retrieval when PKGDEST is defined
+* fixed version color in --info
+* fixed prepare() output always hidden
+* fixed displayed version with -Qu --devel --needed
+* fixed proceed code to handle unexpected input better (thx to Blueeye!)
+* fixed clean cache removal path
+* fixed tsorted targets order overridden with IgnorePkg
+* fixed curl calls when -w flag is in .curlrc (thx to tumido!)
+* fixed obtaining sudo prompt even if in stdout
+* fixed --force not forwarded to AUR packages install
+* fixed potential translation issue due to LANG usage instead of LC_ALL (thx to 71e6fd52!)
+* updated Simplified Chinese translation (thx to victoriqueko!)
+* man page update
+
 ### 4.7.10
 * fixed hang when versioned AUR target is not found
 * fixed -k not limited to AUR packages only (regression introduced in 4.7.0)
