@@ -11,7 +11,7 @@
 * added versioning check for providers
 * adjusted symlink removal compatibility (pacman 5.1)
 * adjusted parsing for deprecated --root
-* optimized speed of repo dependencies computation
+* optimized speed of repo dependencies computation (removed pactree dependency)
 * optimized speed when using [testing] repo
 * fixed default provider always selected as choice
 * fixed prompt display when provided by a single provider
